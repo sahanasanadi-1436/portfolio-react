@@ -1,0 +1,53 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  width:100%;
+  min-height:100vh;
+  font-family: Arial, sans-serif;
+}
+
+#root{
+  width:100%;
+  min-height:100vh;
+}
+
+.page{
+  padding:40px;
+  text-align:center;
+}
+.navbar{
+  width:100%;
+  background-color:black;
+  color:white;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:15px 40px;
+}
+
+.links a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  font-size:18px;
+}
+
+.links a:hover{
+  color:yellow;
+}
+.project-list{
+  list-style-type: disc;
+  margin-top: 20px;
+  text-align: left;
+  display: inline-block;
+}
+ .page-list{
+    list-style-type: disc;
+  margin-top: 20px;
+  text-align: left;
+  display: inline-block;
+ }
